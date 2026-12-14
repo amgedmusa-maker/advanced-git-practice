@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 1. Hello from Main
+=======
+2. Hello from Feature
+>>>>>>> feature-conflict
