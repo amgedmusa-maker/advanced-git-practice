@@ -2,4 +2,8 @@
 2. Hello from Feature
 Testing remote branch
 Learning Git Fetch and Git Log
+<<<<<<< HEAD
 Learning Git Merge vs Rebase
+=======
+Learning Git Rebase
+>>>>>>> 852c984 (Add rebase practice line)
