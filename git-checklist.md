@@ -10,4 +10,3 @@
 - Stage intended files only.
 - Review staged changes.
 - Write a clear commit message.
-
