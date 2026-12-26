@@ -1,0 +1,4 @@
+Learning Interactive Rebase
+Add user registration section
+Add user login section
+Add password reset section
